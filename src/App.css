@@ -1,0 +1,54 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Container for all routes */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Common button styling */
+button {
+  cursor: pointer;
+  outline: none;
+}
+
+/* Loader Container */
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+}
+
+/* Utility Classes */
+.text-white {
+  color: #ffffff;
+}
+
+.text-gray {
+  color: #cbd5e1;
+}
+
+.bg-dark {
+  background-color: #202020;
+}
+
+.bg-light {
+  background-color: #f8fafc;
+}
+
+.rounded {
+  border-radius: 8px;
+}
